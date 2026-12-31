@@ -6,6 +6,11 @@ import { buildPageMetadata, buildWebsiteJsonLd } from '@/lib/seo';
 import { JsonLd } from '@/components/JsonLd';
 import { ToolIcon } from '@/components/ToolIcon';
 import { ComparisonGuide } from '@/components/ComparisonGuide';
+import {
+  AdsterraNativeBanner,
+  AdsterraRectangleBanner,
+  AdsterraTopBanner,
+} from '@/components/Ads';
 
 export const metadata: Metadata = buildPageMetadata({
   title: 'PixelBench — Free Browser Image Tools (No Uploads)',
@@ -29,6 +34,11 @@ export default function HomePage() {
       <JsonLd data={buildWebsiteJsonLd()} />
 
       <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+        {/* Top Responsive Ad Slot (728x90 Desktop / 320x50 Mobile) */}
+        <div className="mb-6">
+          <AdsterraTopBanner />
+        </div>
+
         {/* Hero */}
         <section className="max-w-3xl">
           <p className="inline-flex items-center gap-1.5 rounded-md border border-[#E5E7EB] bg-white px-2.5 py-1 text-xs font-medium text-[#4B5563]">
@@ -77,6 +87,15 @@ export default function HomePage() {
             ))}
           </div>
         </section>
+
+        {/* Middle Ad Slot: Native Banner */}
+        <aside
+          aria-label="Advertisement"
+          data-ad-slot="home-native-banner"
+          className="mt-10"
+        >
+          <AdsterraNativeBanner />
+        </aside>
 
         {/* Why Local Browser Processing */}
         <section
@@ -127,6 +146,9 @@ export default function HomePage() {
             </Link>
           </div>
         </section>
+
+        {/* Lower Ad Slot: 300x250 Display Rectangle */}
+        <AdsterraRectangleBanner />
 
         {/* Visual Quality Guide with Real Photography */}
         <ComparisonGuide />

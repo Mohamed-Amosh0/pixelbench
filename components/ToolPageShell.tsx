@@ -3,6 +3,11 @@ import { ArrowRight, ChevronRight, Lock } from 'lucide-react';
 import { TOOLS, type ToolContent } from '@/lib/tools';
 import { ToolIcon } from './ToolIcon';
 import { ComparisonGuide } from './ComparisonGuide';
+import {
+  AdsterraNativeBanner,
+  AdsterraRectangleBanner,
+  AdsterraTopBanner,
+} from './Ads';
 
 interface ToolPageShellProps {
   tool: ToolContent;
@@ -48,20 +53,27 @@ export function ToolPageShell({
         <p className="mt-3 text-base leading-relaxed text-[#4B5563]">{tool.intro}</p>
       </header>
 
+      {/* Top Responsive Ad Slot (728x90 Desktop / 320x50 Mobile) */}
+      <div className="mt-6">
+        <AdsterraTopBanner />
+      </div>
+
       {/* Main Interactive Tool Workspace */}
       <section
         aria-label={`${tool.name} workspace`}
-        className="mt-7 rounded-xl border border-[#E5E7EB] bg-white p-4 sm:p-6"
+        className="mt-4 rounded-xl border border-[#E5E7EB] bg-white p-4 sm:p-6"
       >
         {children}
       </section>
 
-      {/* Clean Ad-Ready Slot Container (Zero-CLS reserved area when enabled in the future) */}
+      {/* Middle Ad Slot: Native Banner directly below Tool Workspace */}
       <aside
-        aria-label="Sponsor slot"
+        aria-label="Advertisement"
         data-ad-slot={`${tool.slug}-below-tool`}
-        className="mt-8 hidden min-h-[90px] items-center justify-center rounded-lg border border-dashed border-[#E5E7EB] bg-white text-xs text-[#9CA3AF]"
-      />
+        className="mt-8"
+      >
+        <AdsterraNativeBanner />
+      </aside>
 
       {/* How it works */}
       <section aria-labelledby="how-it-works-heading" className="mt-14">
@@ -122,6 +134,9 @@ export function ToolPageShell({
           ))}
         </div>
       </article>
+
+      {/* Lower Ad Slot: 300x250 Display Rectangle between SEO Guide and FAQ */}
+      <AdsterraRectangleBanner />
 
       {/* Visible FAQ matching FAQPage JSON-LD */}
       <section aria-labelledby="faq-heading" className="mt-14">
