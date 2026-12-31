@@ -31,7 +31,7 @@ export function ContactForm() {
           <p className="text-xs font-medium text-[#4B5563]">Direct Email</p>
           <a
             href={`mailto:${SITE.email}`}
-            className="mt-0.5 block text-sm font-semibold text-[#1D4ED8] hover:underline"
+            className="mt-0.5 block break-all text-sm font-semibold text-[#1D4ED8] hover:underline"
           >
             {SITE.email}
           </a>

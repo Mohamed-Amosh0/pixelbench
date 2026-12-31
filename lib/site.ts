@@ -2,7 +2,7 @@ export const SITE = {
   name: 'PixelBench',
   url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://pixelbench-54o.pages.dev').replace(/\/$/, ''),
   tagline: 'Free image tools that run in your browser',
-  email: 'hello@pixelbench.app',
+  email: 'microapps.support+pixelbench@gmail.com',
   locale: 'en_US',
   twitter: '@pixelbench',
   ogImage: '/og-image.png',
