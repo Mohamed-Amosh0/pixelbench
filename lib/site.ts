@@ -1,6 +1,6 @@
 export const SITE = {
   name: 'PixelBench',
-  url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://pixelbench.app').replace(/\/$/, ''),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://pixelbench-54o.pages.dev').replace(/\/$/, ''),
   tagline: 'Free image tools that run in your browser',
   email: 'hello@pixelbench.app',
   locale: 'en_US',
