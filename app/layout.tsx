@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   authors: [{ name: SITE.name }],
   creator: SITE.name,
   publisher: SITE.name,
+  verification: {
+    google: 'gq0KFspTleGW3NvkqDC-rXWqINoLSUKkftCRynr_vdc',
+  },
 };
 
 export default function RootLayout({
